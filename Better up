@@ -1,0 +1,70 @@
+betterup-frontend/
+│── index.html
+│── style.css
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BetterUp | Coaching & Mental Fitness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <h2 class="logo">BetterUp</h2>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#coaching">Coaching</a>
+            <a href="#mental">Mental Fitness</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="btn">Get Started</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Unlock Your Full Potential</h1>
+        <p>Personalized coaching and mental fitness tools to help you grow professionally and personally.</p>
+        <button class="btn-primary">Start Your Journey</button>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="features">
+        <h2>Why BetterUp?</h2>
+        <div class="feature-box">
+            <div class="card">
+                <h3>1-on-1 Coaching</h3>
+                <p>Connect with certified coaches tailored to your goals.</p>
+            </div>
+            <div class="card">
+                <h3>Mental Fitness</h3>
+                <p>Build resilience, focus, and emotional strength.</p>
+            </div>
+            <div class="card">
+                <h3>Career Growth</h3>
+                <p>Improve leadership, communication, and confidence.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coaching Section -->
+    <section id="coaching" class="info">
+        <h2>Professional Coaching</h2>
+        <p>Our expert coaches help individuals and teams achieve clarity, purpose, and success.</p>
+    </section>
+
+    <!-- Mental Fitness -->
+    <section id="mental" class="info alt">
+        <h2>Mental Fitness Tools</h2>
+        <p>Guided exercises, mindfulness sessions, and progress tracking for mental well-being.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>© 2025 BetterUp | Empowering Human Potential</p>
+    </footer>
+
+</body>
+</html>
